@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" role="img">
+  <title>SETO — Origin B / Unbound</title>
+  <g transform="translate(72 72) scale(1)">
+    <g data-part="elbow-nw">
+      <path d="M33.625 0H21A21 21 0 0 0 0 21V33.625" fill="none" stroke="#f3f0eb" stroke-width="17.25" stroke-linecap="round" stroke-linejoin="round" transform="translate(-13.75 -13.75) scale(-1 -1)"/>
+    </g>
+    <g data-part="elbow-ne">
+      <path d="M33.625 0H21A21 21 0 0 0 0 21V33.625" fill="none" stroke="#f3f0eb" stroke-width="17.25" stroke-linecap="round" stroke-linejoin="round" transform="translate(13.75 -13.75) scale(1 -1)"/>
+    </g>
+    <g data-part="elbow-se">
+      <path d="M33.625 0H21A21 21 0 0 0 0 21V33.625" fill="none" stroke="#f3f0eb" stroke-width="17.25" stroke-linecap="round" stroke-linejoin="round" transform="translate(13.75 13.75) scale(1 1)"/>
+    </g>
+    <g data-part="elbow-sw">
+      <path d="M33.625 0H21A21 21 0 0 0 0 21V33.625" fill="none" stroke="#f3f0eb" stroke-width="17.25" stroke-linecap="round" stroke-linejoin="round" transform="translate(-13.75 13.75) scale(-1 1)"/>
+    </g>
+  </g>
+</svg>
