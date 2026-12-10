@@ -18,3 +18,11 @@
 </p>
 
 <sub><a href="./src/generate_continuum.py">Continuum / source</a></sub>
+
+---
+
+<p align="center">
+  <a href="https://github.com/sponsors/diablez">♡ Sponsor</a> &nbsp;·&nbsp;
+  <a href="https://buymeacoffee.com/SETO">Buy me a coffee</a> &nbsp;·&nbsp;
+  Open to engineering opportunities
+</p>
